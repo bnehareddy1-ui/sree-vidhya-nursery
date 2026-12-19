@@ -1,44 +1,87 @@
-# Sree Vidhya Nursery — React starter
+# 🌿 Sree Vidhya Nursery
 
-A responsive React + Vite frontend for the Sree Vidhya Nursery catalogue.
+### Bringing Nature Closer to Your Home 
 
-## Run locally
+I developed Sree Vidhya Nursery website, a responsive website designed to bring the nursery's plant collection and services online. The website makes it easier for customers to explore different varieties of plants, check their sizes and prices, and enquire directly with the nursery.
 
-1. Install Node.js (LTS): https://nodejs.org/
-2. Extract this folder.
-3. Open the `sree-vidhya-nursery` folder in VS Code.
-4. Open Terminal → New Terminal.
-5. Run:
+🌐 Live Website: https://sree-vidhya-nursery-yjde.vercel.app/
 
-```bash
-npm install
-npm run dev
-```
+---
 
-6. Open the local URL printed by Vite (usually http://localhost:5173).
+## About the Project
 
-## What's included
+Sree Vidhya Nursery is a plant nursery website created to provide customers with a simple and convenient way to explore plants online.
 
-- Natural garden visual theme (sage green, cream and beige)
-- Responsive homepage and plant catalogue
-- Sample plant cards with selectable sizes and prices
-- Search and category filters
-- Working cart with quantity controls and estimated total
-- WhatsApp enquiry message using the first nursery contact number
-- Nursery contact and current location section
+The website showcases different plant categories, allows customers to search and filter plants, select available sizes, view prices, and add their favourite plants to a shopping cart.
 
-## Important notes
+It also provides a direct WhatsApp enquiry option, making communication between customers and the nursery easier.
 
-- Plant details and prices are sample data in `src/App.jsx`.
-- The current WhatsApp action opens a message to 9989243636. Update `PHONE_NUMBERS` in `src/App.jsx` if needed.
-- UPI is intentionally not displayed yet.
-- The admin dashboard, owner login, database, image uploads and editable nursery details are not connected yet. Those are later development steps.
-- Plant photographs currently load from Unsplash and therefore need an internet connection. Replace them with owner-uploaded images when the backend is added.
+My goal was to create a user-friendly digital platform that connects nature lovers with the plants they are looking for.
 
-## Production build
+## Nursery Information
 
-```bash
-npm run build
-```
+- Established: 2008
+- Location: Near Rachuloor Gate, Srisailam Highway, Rangareddy District, Telangana, India.
+- Experience: Serving customers with a wide variety of plants and gardening needs since 2008.
 
-The generated production site is placed in the `dist` folder.
+## Key Features
+
+- Plant Catalogue – Explore different varieties of plants.
+-  Search Functionality – Easily find plants by name.
+-  Category Filters – Browse plants based on categories.
+-  Size Selection – Choose from available plant sizes.
+-  Price Display – View prices for different plant sizes.
+-  Shopping Cart – Add plants, update quantities, and view the estimated total.
+-  WhatsApp Enquiry – Contact the nursery directly through WhatsApp.
+-  Responsive Design – Accessible across desktops, tablets, and mobile devices.
+-  Contact & Location – Find nursery contact details and location.
+
+## Technologies Used
+
+- React.js – Building the user interface.
+- Vite – Development environment and build tool.
+- JavaScript – Application functionality.
+- CSS – Styling and responsive layouts.
+- Vercel – Website deployment.
+- Git & GitHub – Version control and project management.
+
+## Design & User Experience
+
+The website follows a natural garden-inspired design with sage green, cream, and beige colours.
+
+The interface focuses on:
+- Simple and clean navigation.
+- Attractive plant displays.
+- Easy access to plant information.
+- A smooth shopping cart experience.
+- Convenient customer enquiries.
+
+## Future Enhancements
+
+I plan to improve the website further by adding:
+
+- Owner login and an admin dashboard.
+- Dynamic plant management (add, edit, and delete plants).
+- Database integration for storing plant information.
+- Image uploads for nursery-owned plant photographs.
+- Real-time availability and stock management.
+- Editable plant prices and nursery details.
+- UPI payment information.
+
+## What I Learned
+
+Through this project, I gained practical experience in:
+
+- Building responsive websites using React.
+- Developing interactive UI components.
+- Implementing search and filtering functionality.
+- Managing application state.
+- Creating shopping cart functionality.
+- Deploying a website using Vercel.
+- Working with GitHub for project management.
+
+## 🌐 Explore the Website
+Live Website: (https://sree-vidhya-nursery-yjde.vercel.app/)
+### Growing Digitally, One Plant at a Time!
+
+*Designed and developed with 💚 for Sree Vidhya Nurser
